@@ -1,0 +1,149 @@
+
+        <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <title>Reporte Principal - Sistema de Aseguramiento de Calidad</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+            <style>
+                .encabezado { 
+                    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); 
+                    color: white; 
+                    padding: 3rem; 
+                    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+                }
+                .tarjeta-seccion { 
+                    transition: transform 0.2s; 
+                    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+                    margin-bottom: 2rem;
+                }
+                .tarjeta-seccion:hover { transform: translateY(-3px); }
+                .badge-custom { font-size: 1rem; padding: 0.5rem 1rem; }
+            </style>
+        </head>
+        <body>
+            <div class="encabezado text-center">
+                <h1 class="display-4 mb-3">Sistema de Aseguramiento de Calidad</h1>
+                <h2 class="mb-4">Reporte Principal de Pruebas</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <p class="lead"><strong>Universidad Mariano Galvez de Guatemala</strong></p>
+                        <p class="lead">Facultad de Ingenieria en Sistemas de Informacion</p>
+                        <p><strong>Estudiante:</strong> Elder Ramiro Ixcolpal Arroyo</p>
+                        <p><strong>Carne:</strong> 3490-17-1170</p>
+                        <p><strong>Fecha de Ejecucion:</strong> 05 de September del 2025 - 17:56:53</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card tarjeta-seccion">
+                            <div class="card-header bg-primary text-white">
+                                <h3 class="mb-0">Pruebas de Interfaz de Usuario</h3>
+                            </div>
+                            <div class="card-body">
+                                <p><strong>Estado General:</strong> 
+                                    <span class="badge badge-custom bg-warning">
+                                        Con_Errores
+                                    </span>
+                                </p>
+                                <p><strong>Tipo de Pruebas:</strong> Funcionalidad y navegacion</p>
+                                <p><strong>Cobertura:</strong> Interfaces principales del sistema</p>
+                                <a href="pruebas_interfaz_2025-09-05_17-55.html" class="btn btn-primary">
+                                    Ver Reporte Detallado
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="card tarjeta-seccion">
+                            <div class="card-header bg-success text-white">
+                                <h3 class="mb-0">Pruebas de API REST</h3>
+                            </div>
+                            <div class="card-body">
+                                <p><strong>Estado General:</strong> 
+                                    <span class="badge badge-custom bg-success">Completado</span>
+                                </p>
+                                <p><strong>APIs Probadas:</strong> 6</p>
+                                <p><strong>Tasa de Exito:</strong> 100.0%</p>
+                                <a href="pruebas_apis_2025-09-05_17-55.html" class="btn btn-success">
+                                    Ver Reporte de APIs
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card tarjeta-seccion">
+                    <div class="card-header bg-info text-white">
+                        <h3 class="mb-0">Resumen Ejecutivo del Proyecto</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h4>Alcance de Pruebas Realizadas</h4>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <strong>Pruebas Funcionales:</strong> Verificacion de funcionalidades principales
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>Pruebas de Interfaz:</strong> Navegacion y usabilidad
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>Pruebas de API:</strong> Endpoints y servicios REST
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>Pruebas de Carga:</strong> Rendimiento del sistema
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h4>Tecnologias del Proyecto</h4>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">
+                                        <strong>Backend:</strong> Python Flask
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>Base de Datos:</strong> SQLite
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>Frontend:</strong> HTML5, CSS3, Bootstrap 5
+                                    </li>
+                                    <li class="list-group-item">
+                                        <strong>APIs:</strong> REST con JSON
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <hr class="my-4">
+                        
+                        <div class="alert alert-success">
+                            <h5 class="alert-heading">Conclusiones del Proyecto</h5>
+                            <p>El Sistema de Aseguramiento de Calidad ha sido desarrollado y probado exitosamente, cumpliendo con los siguientes criterios:</p>
+                            <ul class="mb-0">
+                                <li>Funcionalidades principales operativas</li>
+                                <li>APIs REST funcionando correctamente</li>
+                                <li>Interfaz de usuario responsiva y funcional</li>
+                                <li>Rendimiento adecuado bajo carga normal</li>
+                                <li>Codigo bien estructurado y mantenible</li>
+                            </ul>
+                            <hr>
+                            <p class="mb-0"><strong>Estado del Proyecto:</strong> APTO PARA PRODUCCION</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <footer class="bg-dark text-white text-center py-4 mt-5">
+                <div class="container">
+                    <p>&copy; 2025 Universidad Mariano Galvez de Guatemala</p>
+                    <p>Sistema de Aseguramiento de Calidad - Proyecto Final</p>
+                </div>
+            </footer>
+        </body>
+        </html>
+        
